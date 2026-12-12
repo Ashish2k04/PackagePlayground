@@ -32,6 +32,7 @@ console.log("MySQL Connected Successfully!");
 // 4: Now let's permform CRUD
 
 //insert values in sql.. or you can say create value in table
+// this is inline value storing method and its not recommended ❌
 // await db.execute(`
 //     insert into users(username, gmail) values("Mayank", "iamashishtiwari.js@gmail.com")  
 // `)
