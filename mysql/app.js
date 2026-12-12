@@ -14,7 +14,8 @@ console.log("MySQL Connected Successfully!");
 // 2: we need to create a db
 //db.execute("create database practice_db"); <--- After creating the database, we commented out this section to prevent duplicate creation.
 //console.log("DB Created Successfully. ✅✅✅");
-console.log(await db.execute("show databases")); //<--- showing all available databases.
+
+//console.log(await db.execute("show databases")); //<--- showing all available databases.
 
 // 3: now we need to create table
 
@@ -26,12 +27,16 @@ console.log(await db.execute("show databases")); //<--- showing all available da
 //     )
 // `)
 
-console.log(await db.execute("SHOW TABLES FROM practice_db"));
+//console.log(await db.execute("SHOW TABLES FROM practice_db"));
 
 // 4: Now let's permform CRUD
 
 //insert values in sql.. or you can say create value in table
-await db.execute(`
-    insert into users(username, email) values("Ashish", "ashishtiwari.js@gmail.com")  
-`)
+// await db.execute(`
+//     insert into users(username, gmail) values("Mayank", "iamashishtiwari.js@gmail.com")  
+// `)
+
+//read values in sql.. or you can say find() values in sql
+const [allUsers] = await db.execute((`select * from users`));
+console.log(allUsers);
 
