@@ -18,12 +18,14 @@ console.log(await db.execute("show databases")); //<--- showing all available da
 
 // 3: now we need to create table
 
-db.execute(`
+await db.execute(`
     create table users(
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(50) NOT NULL,
     gmail VARCHAR(50) NOT NULL UNIQUE
     )
 `)
+
+
 
 // 4: Now let's permform CRUD
