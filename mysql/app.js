@@ -29,13 +29,20 @@ console.log("MySQL Connected Successfully!");
 
 //console.log(await db.execute("SHOW TABLES FROM practice_db"));
 
-// 4: Now let's permform CRUD
+// 4: Now let's permform CRUD 
 
 //insert values in sql.. or you can say create value in table
 // this is inline value storing method and its not recommended ❌
 // await db.execute(`
 //     insert into users(username, gmail) values("Mayank", "iamashishtiwari.js@gmail.com")  
 // `)
+
+// Using prepared statements is recommended to store values ✅
+// await db.execute(`
+//     insert into users(username, gmail) values(?,?)  
+// `, ["Ace", "ace2k4@gmail.com"])
+
+// ---------------------------------------------------------------------------------
 
 //read values in sql.. or you can say find() values in sql
 const [allUsers] = await db.execute((`select * from users`));
