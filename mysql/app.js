@@ -56,7 +56,7 @@ console.log("MySQL Connected Successfully!");
 // ];
 
 // await db.query(`
-//     insert into users(username, gmail) values ?
+//     INSERT INTO users(username, gmail) VALUES ?
 // `, [values]);
 
 console.log(await db.execute("SELECT * FROM users"));
