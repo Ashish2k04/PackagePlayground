@@ -59,8 +59,10 @@ console.log("MySQL Connected Successfully!");
 //     insert into users(username, gmail) values ?
 // `, [values]);
 
-//console.log(await db.execute("select * from users"));
+console.log(await db.execute("select * from users"));
 
-//let's select specific value from sql.. 
+//let's select specific value from table.. 
 const [allUsers] = await db.execute((`select * from users where id="4"`));
 console.log(allUsers);
+
+//let's delete specific value from table
