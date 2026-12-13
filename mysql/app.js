@@ -55,6 +55,7 @@ console.log("MySQL Connected Successfully!");
 //     ["Sangbid", "sangbid@gmail.com"],
 // ];
 
+// for inserting multiple values we use query not execute
 // await db.query(`
 //     INSERT INTO users(username, gmail) VALUES ?
 // `, [values]);
