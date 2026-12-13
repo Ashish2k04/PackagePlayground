@@ -56,7 +56,7 @@ const values = [
 ];
 
 await db.execute(`
-    insert into users(username, gmail) values(?)
+    insert into users(username, gmail) values ?
 `, [values]);
 
 console.log(await db.execute("select * from users"));
