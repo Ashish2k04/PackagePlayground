@@ -45,7 +45,7 @@ console.log("MySQL Connected Successfully!");
 // ---------------------------------------------------------------------------------
 
 //read values in sql.. or you can say find() values in sql
-// const [allUsers] = await db.execute((`select * from users`));
+// const [allUsers] = await db.execute((`SELECT * FROM users`));
 // console.log(allUsers);
 
 //Lets insert multiple values in sql.. or you can say create multiple values in table
