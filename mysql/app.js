@@ -49,11 +49,11 @@ const [allUsers] = await db.execute((`select * from users`));
 console.log(allUsers);
 
 //Lets insert multiple values in sql.. or you can say create multiple values in table
-const values = [
-    ["Sanket", "sanket@gmail.com"],
-    ["Kush", "kush@gmail.com"],
-    ["Sangbid", "sangbid@gmail.com"],
-];
+// const values = [
+//     ["Sanket", "sanket@gmail.com"],
+//     ["Kush", "kush@gmail.com"],
+//     ["Sangbid", "sangbid@gmail.com"],
+// ];
 
 await db.query(`
     insert into users(username, gmail) values ?
