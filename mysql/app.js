@@ -45,8 +45,8 @@ console.log("MySQL Connected Successfully!");
 // ---------------------------------------------------------------------------------
 
 //read values in sql.. or you can say find() values in sql
-const [allUsers] = await db.execute((`select * from users`));
-console.log(allUsers);
+// const [allUsers] = await db.execute((`select * from users`));
+// console.log(allUsers);
 
 //Lets insert multiple values in sql.. or you can say create multiple values in table
 // const values = [
@@ -59,6 +59,8 @@ console.log(allUsers);
 //     insert into users(username, gmail) values ?
 // `, [values]);
 
-console.log(await db.execute("select * from users"));
+//console.log(await db.execute("select * from users"));
 
 //let's select specific value from sql.. 
+const [allUsers] = await db.execute((`select * from users where id="4"`));
+console.log(allUsers);
