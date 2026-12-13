@@ -59,7 +59,7 @@ console.log("MySQL Connected Successfully!");
 //     insert into users(username, gmail) values ?
 // `, [values]);
 
-console.log(await db.execute("select * from users"));
+console.log(await db.execute("SELECT * FROM users"));
 
 //let's select specific value from table.. 
 const [allUsers] = await db.execute((`SELECT * FROM USERS WHERE id="4"`));
