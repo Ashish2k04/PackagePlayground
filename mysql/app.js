@@ -55,7 +55,7 @@ const values = [
     ["Sangbid", "sangbid@gmail.com"],
 ];
 
-await db.execute(`
+await db.query(`
     insert into users(username, gmail) values ?
 `, [values]);
 
