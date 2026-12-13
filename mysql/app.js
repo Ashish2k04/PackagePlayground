@@ -48,3 +48,16 @@ console.log("MySQL Connected Successfully!");
 const [allUsers] = await db.execute((`select * from users`));
 console.log(allUsers);
 
+//Lets insert multiple values in sql.. or you can say create multiple values in table
+const users = [
+    ["Sanket", "sanket@gmail.com"],
+    ["Kush", "kush@gmail.com"],
+    ["Sangbid", "sangbid@gmail.com"],
+];
+
+await db.execute(`
+    insert into users(username, gmail) values(?)
+`, [users]);
+
+console.log(await db.execute("select * from users"));
+
