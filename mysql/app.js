@@ -39,7 +39,7 @@ console.log("MySQL Connected Successfully!");
 
 // Using prepared statements is recommended to store values ✅
 // await db.execute(`
-//     insert into users(username, gmail) values(?,?)  
+//     INSERT INTO users(username, gmail) VALUES(?,?)  
 // `, ["Ace", "ace2k4@gmail.com"])
 
 // ---------------------------------------------------------------------------------
