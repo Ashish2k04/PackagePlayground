@@ -55,9 +55,10 @@ console.log(allUsers);
 //     ["Sangbid", "sangbid@gmail.com"],
 // ];
 
-await db.query(`
-    insert into users(username, gmail) values ?
-`, [values]);
+// await db.query(`
+//     insert into users(username, gmail) values ?
+// `, [values]);
 
 console.log(await db.execute("select * from users"));
 
+//let's select specific value from sql.. 
