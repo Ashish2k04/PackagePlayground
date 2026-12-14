@@ -11,8 +11,8 @@ const db = await mysql.createConnection({
 
 console.log("MySQL Connected Successfully!");
 
-// 2: we need to create a db
-//db.execute("create database practice_db"); <--- After creating the database, we commented out this section to prevent duplicate creation.
+//2: we need to create a db
+//db.execute("create database practice_db"); //<--- After creating the database, we commented out this section to prevent duplicate creation.
 //console.log("DB Created Successfully. ✅✅✅");
 
 //console.log(await db.execute("show databases")); //<--- showing all available databases.
@@ -67,3 +67,8 @@ console.log("MySQL Connected Successfully!");
 // console.log(allUsers);
 
 //let's delete specific value from table..
+//  await db.execute(`
+//     DELETE FROM users WHERE id="3"    
+// `)
+
+// console.log(await db.execute(`SELECT * FROM users`));
