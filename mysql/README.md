@@ -81,3 +81,4 @@ node app.js
 
 The application connects to your local MySQL server using the `root` user and `practice_db` database.
 
+
