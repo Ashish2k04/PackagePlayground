@@ -72,3 +72,10 @@ console.log("MySQL Connected Successfully!");
 // `)
 
 // console.log(await db.execute(`SELECT * FROM users`));
+
+
+//lets update the values inside the table
+await db.execute(`
+    UPDATE username="Kuldeep" FROM TABLE users WHERE id="2" 
+`)
+ console.log(await db.execute(`SELECT * FROM users`));
