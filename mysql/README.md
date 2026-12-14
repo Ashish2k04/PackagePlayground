@@ -82,3 +82,29 @@ node app.js
 The application connects to your local MySQL server using the `root` user and `practice_db` database.
 
 
+## Concepts Covered
+
+| Concept | Purpose |
+|---|---|
+| Connection | Connect Node.js with MySQL |
+| CREATE DATABASE | Create a database |
+| CREATE TABLE | Define table structure |
+| INSERT | Add records |
+| SELECT | Retrieve records |
+| WHERE | Filter specific records |
+| UPDATE | Modify existing records |
+| DELETE | Remove records |
+| Prepared Statements | Safely pass values into SQL queries |
+
+## Notes
+
+- Make sure MySQL is running before executing the application.
+- The database and `users` table must exist before running queries that use them.
+- Several examples in `app.js` are commented out so they can be enabled and practiced individually.
+- The currently active query updates the username for the row with `id = 2` and then displays the users table.
+- This is a local learning setup and not a production-ready database configuration.
+
+## Learning Log
+
+This folder will continue to grow as I explore more MySQL concepts and practice writing SQL queries with Node.js.
+
