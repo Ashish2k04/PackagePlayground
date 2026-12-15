@@ -7,6 +7,9 @@ const db = await mysql.createConnection({
     user: "root",
     password: process.env.MYSQL_PASSWORD,
     database: "practice_db",
+    port: 3306,
+    ssl: false,
+    allowPublicKeyRetrieval: true
 });
 
 console.log("MySQL Connected Successfully!");
@@ -78,4 +81,4 @@ console.log("MySQL Connected Successfully!");
 await db.execute(`
     UPDATE users SET username="Kuldeep" WHERE id="2" 
 `)
- console.log(await db.execute(`SELECT * FROM users`));
+console.log(await db.execute(`SELECT * FROM users`));
