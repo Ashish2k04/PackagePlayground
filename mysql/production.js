@@ -24,5 +24,7 @@ await db.execute(`CREATE TABLE IF NOT EXISTS users(
 const [rows] = await db.execute(`SHOW TABLES FROM practice_db`)
 console.log(rows)
 
-
+//await db.execute(`INSERT INTO users(username, email) VALUES("Ashish Tiwari", "ashishtiwari.js@gmail.com")`);
+const [data] = await db.execute(`SELECT * FROM users`);
+console.log(data);
 
