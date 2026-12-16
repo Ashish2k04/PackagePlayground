@@ -1,7 +1,6 @@
 import "dotenv/config";
 import fs from "node:fs";
 import mysql from "mysql2/promise";
-import { log } from "node:console";
 
 const db = await mysql.createConnection({
     host: process.env.TIDB_HOST,
