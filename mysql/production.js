@@ -8,6 +8,6 @@ const db = await mysql.createConnection({
     database: process.env.TIDB_DATABASE,
     port: process.env.TIDB_PORT,
     ssl: {
-        ca: fs.readFileSync()
+        ca: fs.readFileSync(process.env.TIDB_CA_PATH)
     }
 })
