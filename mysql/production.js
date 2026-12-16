@@ -5,7 +5,7 @@ const db = await mysql.createConnection({
     host: process.env.TIDB_HOST,
     user: process.env.TIDB_USER,
     password: process.env.TIDB_PASSWORD,
-    database,
+    database: process.env.TIDB_DATABASE,
     port,
     ssl: {
         ca: fs.readFileSync()
