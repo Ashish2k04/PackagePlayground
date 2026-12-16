@@ -1,6 +1,7 @@
 import "dotenv/config";
 import fs from "node:fs";
 import mysql from "mysql2/promise";
+import { log } from "node:console";
 
 const db = await mysql.createConnection({
     host: process.env.TIDB_HOST,
@@ -12,4 +13,9 @@ const db = await mysql.createConnection({
         ca: fs.readFileSync(process.env.TIDB_CA_PATH)
     }
 })
+
+//await db.execute("CREATE DATABASE IF NOT EXISTS practice_db");
+
+
+
 
