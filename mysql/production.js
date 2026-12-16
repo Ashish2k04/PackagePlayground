@@ -12,3 +12,4 @@ const db = await mysql.createConnection({
         ca: fs.readFileSync(process.env.TIDB_CA_PATH)
     }
 })
+
