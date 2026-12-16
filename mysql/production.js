@@ -4,7 +4,7 @@ import mysql from "mysql2/promise";
 const db = await mysql.createConnection({
     host: process.env.TIDB_HOST,
     user: process.env.TIDB_USER,
-    password,
+    password: process.env.TIDB_PASSWORD,
     database,
     port,
     ssl: {
