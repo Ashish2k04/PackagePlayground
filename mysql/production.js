@@ -28,3 +28,9 @@ console.log(rows)
 const [data] = await db.execute(`SELECT * FROM users`);
 console.log(data);
 
+const values = [
+    ["Prince Tiwari", "prince@gmail.com"],
+    ["Kuldeep Tiwari", "kuldeep@gmail.com"],
+    ["Mayank Tiwari", "mayank@gmail.com"]
+]
+
