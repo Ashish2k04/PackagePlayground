@@ -2,7 +2,7 @@ import "dotenv/config";
 import mysql from "mysql2/promise";
 
 const db = await mysql.createConnection({
-    host,
+    host: process.env.TIDB_HOST,
     user,
     password,
     database,
