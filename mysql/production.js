@@ -1,4 +1,5 @@
 import "dotenv/config";
+import fs from "node:fs";
 import mysql from "mysql2/promise";
 
 const db = await mysql.createConnection({
